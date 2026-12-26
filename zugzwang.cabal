@@ -74,7 +74,7 @@ library
     import:           ghc-options
 
     -- Modules exported by the library.
-    exposed-modules:  MyLib
+    exposed-modules:  Board Piece
 
     -- Modules included in this library but not exported.
     -- other-modules:
